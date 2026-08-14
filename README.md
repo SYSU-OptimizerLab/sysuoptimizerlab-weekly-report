@@ -14,15 +14,15 @@
 推荐直接安装：
 
 ```bash
-npx sysuoptimizerlab-weekly-ai-work-report
+npx sysuoptimizerlab-weekly-report
 ```
 
-安装器会把 `sysuoptimizerlab-weekly-ai-work-report` 复制到 Codex skills 目录。目标已存在时会停止，不会静默覆盖；确认要替换时使用 `--force`。
+安装器会把 `sysuoptimizerlab-weekly-report` 复制到 Codex skills 目录。目标已存在时会停止，不会静默覆盖；确认要替换时使用 `--force`。
 
 ## 使用示例
 
 ```text
-使用 $sysuoptimizerlab-weekly-ai-work-report，读取我最近一周的 Codex 记录，生成本周工作内容和下周工作计划。
+使用 $sysuoptimizerlab-weekly-report，读取我最近一周的 Codex 记录，生成本周工作内容和下周工作计划。
 ```
 
 也可以附上其他 AI 的聊天导出、Markdown、文本或表格记录，并指定日期范围、语言、字数或已有周报模板。
@@ -39,4 +39,4 @@ npx sysuoptimizerlab-weekly-ai-work-report
 2. 验证……
 ```
 
-详细工作流见 [`sysuoptimizerlab-weekly-ai-work-report/SKILL.md`](sysuoptimizerlab-weekly-ai-work-report/SKILL.md)。
+详细工作流见 [`sysuoptimizerlab-weekly-report/SKILL.md`](sysuoptimizerlab-weekly-report/SKILL.md)。

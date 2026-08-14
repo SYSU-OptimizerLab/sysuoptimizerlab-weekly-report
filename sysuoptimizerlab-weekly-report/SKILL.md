@@ -1,5 +1,5 @@
 ---
-name: sysuoptimizerlab-weekly-ai-work-report
+name: sysuoptimizerlab-weekly-report
 description: Read the most recent week of Codex task history or user-provided work records from other AI tools, verify concrete outcomes, and draft a Chinese weekly report with “本周工作内容” and “下周工作计划” at a requested or template-matched length. Use when the user asks to summarize AI work history, 写周报, 汇总最近一周工作, 生成本周工作内容, or 生成下周工作计划.
 ---
 

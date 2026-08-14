@@ -5,7 +5,7 @@ import { homedir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const skillName = "sysuoptimizerlab-weekly-ai-work-report";
+const skillName = "sysuoptimizerlab-weekly-report";
 const args = new Set(process.argv.slice(2));
 
 if (args.has("--help") || args.has("-h")) {
