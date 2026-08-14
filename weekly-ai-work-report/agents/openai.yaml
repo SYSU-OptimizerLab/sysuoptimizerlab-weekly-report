@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 工作周报"
+  short_description: "汇总最近一周 AI 工作记录，生成本周工作与下周计划"
+  default_prompt: "Use $weekly-ai-work-report to summarize my last week of Codex or other AI work into a concise weekly report."
