@@ -40,6 +40,21 @@ Count work as completed only when supported by a final response, visible artifac
 
 Read [references/report-style.md](references/report-style.md) before drafting.
 
+## Handle a low-activity week
+
+When there are few concrete deliverables, switch from an output-heavy report to a research-progress report. Search the available evidence for genuine:
+
+- papers opened, read, summarized, compared, or discussed;
+- literature queries and candidate directions;
+- methods, assumptions, datasets, or baselines examined;
+- failed attempts, negative findings, and routes ruled out;
+- questions clarified, decisions narrowed, and experiment designs drafted;
+- environment preparation or blocker diagnosis that materially enables later work.
+
+Convert these into defensible progress by stating the action, the takeaway, and how it affects the next step. Use modest language such as “调研”“梳理”“初步比较”“形成待验证假设”“排除不合适路线”. Do not claim a paper was read merely because it appeared in search results, and never invent paper titles, experimental results, meetings, artifacts, or progress.
+
+If the records contain almost nothing, ask for 2–5 genuine anchors such as papers skimmed, problems considered, conversations held, or next-week priorities. If the user wants an immediate draft, write a conservative planning-and-reconnaissance report and mark unsupported specifics as needing confirmation.
+
 ## Draft and check
 
 Return only the report unless the user asks for evidence or methodology. Default to Chinese and use these two headings:

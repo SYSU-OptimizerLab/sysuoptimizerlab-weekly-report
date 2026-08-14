@@ -19,6 +19,17 @@ Order items by impact. Prefer this structure when evidence exists:
 
 Use cautious verbs for partial work: “初步整理”“完成第一轮”“正在测试”“定位到”“形成候选方案”.
 
+### Low-output wording
+
+When the week mainly contains reading or thinking, expand only real intellectual work:
+
+- “阅读并梳理《论文名》，重点比较其问题设定、核心机制与实验结论，初步判断其对当前方向的启发是……”
+- “围绕某问题检索相关工作，按方法路线整理候选论文，明确后续优先验证……”
+- “对现有方案进行可行性分析，识别出主要风险在于……，因此将下一步收敛为……”
+- “复盘未达到预期的尝试，定位可能原因包括……，尚需通过……进一步确认。”
+
+Never use these sentence frames without source evidence. A polished report may emphasize genuine reading and reasoning, but must not manufacture activity.
+
 ## 下周工作计划
 
 Carry forward no more than the most important 3–5 tracks. Prefer:
