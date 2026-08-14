@@ -13,15 +13,32 @@
 
 ## 安装
 
-需要 Node.js 18 或更高版本。
+### 直接让 AI 安装（推荐）
+
+复制仓库链接：
+
+```text
+https://github.com/SYSU-OptimizerLab/sysuoptimizerlab-weekly-report
+```
+
+然后发给 Codex 或其他支持安装 Skill 的 AI：
+
+```text
+请从这个 GitHub 仓库安装 Skill：
+https://github.com/SYSU-OptimizerLab/sysuoptimizerlab-weekly-report
+```
+
+AI 会读取仓库并完成安装；安装后重新开启一个任务即可使用。
 
 ### npx 安装
+
+> npm 包发布后可用，需要 Node.js 18 或更高版本。
 
 ```bash
 npx sysuoptimizerlab-weekly-report
 ```
 
-Skill 将安装到 Codex 的 `skills/sysuoptimizerlab-weekly-report` 目录。安装后重新开启一个 Codex 任务即可使用。
+Skill 将安装到 Codex 的 `skills/sysuoptimizerlab-weekly-report` 目录。
 
 ### 更新或重新安装
 
