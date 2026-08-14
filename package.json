@@ -1,0 +1,24 @@
+{
+  "name": "sysuoptimizerlab-weekly-ai-work-report",
+  "version": "1.0.0",
+  "description": "Install the SYSU Optimizer Lab weekly AI work report skill for Codex.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "sysuoptimizerlab-weekly-ai-work-report": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "sysuoptimizerlab-weekly-ai-work-report",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "codex",
+    "skill",
+    "weekly-report",
+    "sysuoptimizerlab"
+  ]
+}
